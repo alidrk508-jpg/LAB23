@@ -4,7 +4,7 @@ Ce projet Android illustre l'intégration de mécanismes de sécurité natifs vi
 
 ## 📺 Démonstration
 
- <img src="./demo/demo.gif" width="500">
+ <img src="./demo/demo.gif" width="400">
 
 ## 🚀 Fonctionnalités
 - **Détection Anti-Debug (ptrace)** : Utilise l'appel système `ptrace` pour vérifier si le processus est déjà tracé par un débogueur.
