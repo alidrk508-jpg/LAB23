@@ -3,7 +3,8 @@
 Ce projet Android illustre l'intégration de mécanismes de sécurité natifs via JNI (Java Native Interface) pour détecter les environnements de débogage et d'instrumentation.
 
 ## 📺 Démonstration
-![Démonstration du projet](./demo/demo.gif)
+
+ <img src="./demo/demo.gif" width="500">
 
 ## 🚀 Fonctionnalités
 - **Détection Anti-Debug (ptrace)** : Utilise l'appel système `ptrace` pour vérifier si le processus est déjà tracé par un débogueur.
