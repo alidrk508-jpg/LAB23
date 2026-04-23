@@ -2,7 +2,7 @@
 
 Ce projet Android illustre l'intégration de mécanismes de sécurité natifs via JNI (Java Native Interface) pour détecter les environnements de débogage et d'instrumentation.
 
-## 📺 Démonstration
+## 📺 Démonstration (Exécution sur Émulateur )
 
  <img src="./demo/demo.gif" width="400">
 
